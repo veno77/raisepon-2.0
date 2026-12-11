@@ -1,3 +1,11 @@
+-------------------------------------------------------------
+--- RAISEPON 2.0 is OBSOLETE!!! Please check RAISEPON 3.0 ---
+-------------------------------------------------------------
+
+
+
+
+
 For Docker installation check the docker_build branch.
 
 RAISEPON 2.0
